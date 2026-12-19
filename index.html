@@ -1097,7 +1097,34 @@ music.play().catch(() => {
 .window {
     z-index: 3;
 }
+/* =================================
+   MOBILE VERSION - ĐIỆN THOẠI
+   Không chỉnh sửa CSS bản gốc
+================================= */
 
+@media screen and (max-width: 768px) {
+
+    .photo-frame {
+        top: 18%;
+        left: 3%;
+        width: 94%;
+        height: 58vh;
+    }
+
+    .photo-frame img {
+        object-position: center;
+    }
+
+    .message {
+        max-width: 90%;
+        font-size: clamp(12px, 3.8vw, 17px);
+    }
+
+    .window {
+        max-width: 95%;
+    }
+
+}
 </style>
 
 <body id="body" style="display:flex; align-items: center;justify-content: center;height: 100vh;">
