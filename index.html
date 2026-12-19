@@ -1062,12 +1062,29 @@
     overflow: hidden;
 }
 
+.photo-frame {
+    position: absolute;
+    top: calc(60% - 230px);
+    left: calc(20% + 180px);
+    width: calc(80% - 180px);
+    height: 45vh;
+    overflow: hidden;
+    z-index: 0;
+}
+
 .photo-frame img {
-    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 70% 70%;
+    object-position: 70% 45%;
+}
+
+.message {
+    z-index: 2;
+}
+
+.window {
+    z-index: 3;
 }
 
 </style>
